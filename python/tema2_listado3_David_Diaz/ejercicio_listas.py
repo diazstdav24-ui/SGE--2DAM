@@ -57,13 +57,14 @@ while loop:
 
         case 3: 
 
+            cont = 1
+
             for recaudacion in recaudado: 
 
-                cont = 1
 
                 print(f'Día {cont}: {recaudacion}')
 
-                cont += 1
+                cont = cont + 1
 
         case 4: 
 
@@ -110,10 +111,9 @@ while loop:
 
             mayoresRecaudacion = ordenada[5:]
 
-            print(menoresRecaudacion)
+            tupla = (menoresRecaudacion, mayoresRecaudacion)
 
-            print(mayoresRecaudacion)
-            
-        case f : 
+            for menor, mayor in zip(tupla[0], tupla[1]):
+                print(f"{menor} | {mayor}")
 
-            
+        

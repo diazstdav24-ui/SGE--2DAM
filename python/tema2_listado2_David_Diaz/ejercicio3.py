@@ -93,13 +93,13 @@ while loop:
 
                 notaMedia = notaMedia if 0.0 <= notaMedia <= 10.0 else None
 
-                for dni, nota in diccionario.items():
+            for dni, nota in diccionario.items():
                     
-                    if notaMedia <= nota:
+                if notaMedia <= nota:
 
-                        diccionario_media.setdefault(dni,nota)
+                    diccionario_media.setdefault(dni,nota)
 
-                print(diccionario_media)
+            print(diccionario_media)
 
         case 0: 
 

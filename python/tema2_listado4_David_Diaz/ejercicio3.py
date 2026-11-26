@@ -41,3 +41,24 @@ with open('ficheros/copia_fichero1.txt') as f:
 líneas en orden inverso.
 """
 
+print("Ejercicio 5")
+
+f = open('ficheros/datos.txt')
+
+lineas = f.readlines()
+
+lineas = lineas.split(' ')
+
+lineas.reverse()
+
+invertido = ' '.join(lineas)
+
+print(f"invertida:{invertido}")
+
+f.close()
+
+f =  open('ficheros/invertido.txt', 'w')
+
+f.write(invertido)
+
+f.close()
