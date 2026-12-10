@@ -20,10 +20,10 @@ Escriba un número entero positivo: 3
 
 def generar_estrellas(numero):
 
-    for i in range(0, numero):
+    for i in range(numero):
         print('* ' * numero)
 
-    for i in range(0, numero):
+    for i in range(numero):
         print(' ' * (numero * 2) + '* ' * numero)
 
 
