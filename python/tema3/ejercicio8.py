@@ -12,6 +12,6 @@ def maraton_series(horas: int):
     return divmod(horas, 24)
 
 
-print(maraton_series(27))  # (1, 3)
-print(maraton_series(48))  # (2, 0)
-print(maraton_series(5))   # (0, 5)
+print(maraton_series(27))  
+print(maraton_series(48))  
+print(maraton_series(5))   

@@ -8,12 +8,15 @@ Escriba el número de segmentos: 3
 """
 
 
-m = int(input('Escriba el tamaño del segmento'))
+m = int(input('Escriba el tamaño del segmento: '))
+n = int(input('Escriba el número de segmentos: '))
 
-n = int(input('Número de segementos'))
+segmento = ' '.join('*' * m)
+separador = ' ' * (2 * m + 1)
 
-def separarPorSegmentos(n, m): 
 
-    for m
+def juntar_segmentos(segmento, separador, n):
+    return separador.join([segmento] * n)
 
-    
+
+print(juntar_segmentos(segmento, separador, n))
